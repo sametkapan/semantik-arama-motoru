@@ -1,0 +1,34 @@
+Fotosentez
+
+Fotosentez, bitkiler ve diğer canlılar tarafından, ışık enerjisini organizmaların yaşamsal eylemlerine enerji sağlamak için daha sonra serbest bırakılabilecek kimyasal enerjiye dönüştürmek için kullanılan bir işlemdir. Bu kimyasal enerji, karbondioksit ve sudan sentezlenen şekerler gibi karbonhidrat moleküllerinde depolanır.
+
+Özellikleri
+
+Fotosentez sözcüğü, Yunanca phōs (ışık) ve sentez (bir araya getirmek) sözcüklerinin bir araya getirilmesi ile oluşturulmuştur.
+Çoğu durumda oksijen yan ürün olarak salınır. Çoğu bitki, çoğu alg ve siyanobakteri fotosentez yapar; bu tür canlılara fotoototroflar denir. Fotosentez, Dünya atmosferinin oksijen içeriğinin üretilmesinden ve korunmasından büyük ölçüde sorumludur ve tüm organik bileşikler ve Dünya'daki yaşam için gerekli enerjinin çoğunu sağlar.
+Her ne kadar fotosentez farklı türler aracılığıyla farklı biçimlerde gerçekleştirilse de işlem her zaman ışıktan gelen enerjinin yeşil klorofil pigmentleri içeren reaksiyon merkezleri olarak adlandırılan proteinler tarafından emildiğinde başlar. Bitkilerde bu proteinler, en çok yaprak hücrelerinde bulunan ve kloroplast adı verilen organellerde bulunurken, bakterilerde hücre zarına gömülürler. Bu ışığa bağımlı tepkimelerde, su gibi uygun maddelerden elektronları almak için bir miktar enerji kullanılır. Sudan elektron alınmasının sonucu olarak su oksijen ve hidrojene parçalanmış olur. Suyun bölünmesiyle salınan hidrojen, kısa süreli enerji kaynağı olarak görev alan iki başka bileşiğin oluşturulmasında kullanılır: indirgenmiş nikotinamid adenin dinükleotid fosfat (NADPH) ve adenozin trifosfat (ATP-hücrelerin "enerji para birimi").
+Bitkiler, algler ve siyanobakterilerde, şekerler biçimindeki uzun süreli enerji depoları, Calvin döngüsü adı verilen ışıktan bağımsız tepkimeler tarafından üretilir; bazı bakteriler aynı sonuca ulaşmak için ters Krebs döngüsü gibi farklı mekanizmalar kullanır.
+İlk fotosentetik canlılar, sanılana göre yaşamın evrimsel tarihinde erken evrimleşmiştir ve büyük olasılıkla elektron kaynakları olarak su yerine hidrojen veya Hidrojen sülfür gibi indirgeyici maddeler kullanmıştır. Siyanobakteriler ise daha sonra ortaya çıktı; ürettikleri aşırı oksijen, karmaşık yaşamın gelişimine olanak veren Dünya'nın oksijenlenmesine doğrudan katkıda bulunmuştur. Günümüzde, küresel olarak fotosentez yoluyla elde edilen ortalama enerji yakalama oranı yaklaşık 130 terrawatt'tır, bu da insan uygarlığının mevcut güç tüketiminin yaklaşık sekiz katıdır.
+
+Önemi
+
+Fotosentez, ışık enerjisini kimyasal bağ enerjisine dönüştürerek ilk basamaktaki organik madde üretimini sağlayan mekanizmadır.
+Bitkiler besin zincirinin ilk halkasını oluşturduğundan, diğer tüm canlıların var olabilmesi ve yaşamlarını sürdürebilmeleri için gerekli enerji fotosentez olayı sırasında elde edilir.
+Fotosentezle havanın CO2 ve O2 dengesi korunmaktadır.
+Fotosenteze ilişkin bulgular, her yeşil bitkinin organik madde üreten bir fabrika olduğu, bu süreçte güneş enerjisini kullanan aygıtların kloroplastlar olduğunu göstermiştir. Yeryüzüne ulaşan güneş ışınlarının yalnızca yarısı fotosentezde kullanılmaktadır.
+
+Işığa bağlı tepkimeler
+
+Işığa bağlı tepkimeler, canlının ışıklı ortamda ışığa bağımsız tepkimeler için gereken ATP ve NADPH'yi ürettiği bir dizi tepkime zinciridir. Bu tepkimeler tilakoid zar üzerinde gerçekleşir. Işığı soğuran klorofil molekülünden serbest kalan elektronlar elektron taşıma sistemi (ETS) elemanlarından geçer. Bu sırada ATP ve NADPH çıkışı olur.
+
+Calvin döngüsü
+
+Calvin-Benson döngüsü, fotosentez sırasında kloroplast'ta gerçekleşen kimyasal reaksiyonlar kümesidir. Bu döngü karanlık evre reaksiyonları içindedir çünkü Güneş ışığından enerji sağlandıktan sonraki bölgede yer alır. Calvin döngüsü ismini, bunu bulduğu için 1961 Nobel Kimya Ödülü'nü kazanan Melvin Calvin'den alır.
+
+Fotosentez hızını etkileyen etkenler
+
+CO2 miktarı: Karbondioksit arttığında fotosentez hızı belli bir yere kadar artar, sonra sabit kalır.
+Işık şiddeti: Arttığında fotosentez hızı belli bir değere kadar artar, sonra sabit kalır.
+Işık rengi (dalga boyu): Fotosentez en çok mor ve kırmızı ışıkta gerçekleşir, en düşük hız ise yeşildedir.
+Sıcaklık: Enzimlerin çalıştığı optimum sıcaklık olan 25-35 derece arası fotosentez hızı maksimumdur. Eğer sıcaklık artmaya devam ederse enzimler bozulur. Sıcaklık çok düşerse enzimler durur.
+Su miktarı: Su miktarı %15'in altına indiğinde enzimler inaktif olacağından fotosentez durur. Su miktarının belli bir değerden sonra artması fotosentez hızını etkilemez.

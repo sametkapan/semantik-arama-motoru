@@ -1,0 +1,37 @@
+{
+  "aciklama": "Elle etiketlenmiş değerlendirme seti. 'beklenen' alanı, sorgunun cevabını içeren belgenin dosya adıdır; null ise belgelerde cevabı yoktur (sistem 'ilgili sonuç yok' demelidir). Sorgular, belgedeki kelimeleri birebir tekrar etmeyecek şekilde yazılmıştır.",
+  "belgeler": [
+    "sample_docs/otomobil_piyasasi.txt",
+    "sample_docs/saglikli_yasam.txt",
+    "sample_docs/gunes_sistemi.md",
+    "sample_docs/mercimek_corbasi.txt",
+    "sample_docs/parola_guvenligi.docx",
+    "sample_docs/yenilenebilir_enerji.pdf",
+    "sample_docs/vikipedi/fotosentez.txt",
+    "sample_docs/vikipedi/deprem.txt",
+    "sample_docs/vikipedi/kara_delik.txt",
+    "sample_docs/vikipedi/satranc.txt"
+  ],
+  "sorgular": [
+    {"id": "S01", "sorgu": "araç fiyatları neden bu kadar yükseldi", "beklenen": "otomobil_piyasasi.txt"},
+    {"id": "S02", "sorgu": "elektrikli arabaların avantajları nelerdir", "beklenen": "otomobil_piyasasi.txt"},
+    {"id": "S03", "sorgu": "kalp sağlığı için haftada ne kadar spor yapmalıyım", "beklenen": "saglikli_yasam.txt"},
+    {"id": "S04", "sorgu": "kızıl renkte görünen gezegen hangisi", "beklenen": "gunes_sistemi.md"},
+    {"id": "S05", "sorgu": "halkalarıyla ünlü gök cismi", "beklenen": "gunes_sistemi.md"},
+    {"id": "S06", "sorgu": "çorbayı nasıl pürüzsüz kıvama getiririm", "beklenen": "mercimek_corbasi.txt"},
+    {"id": "S07", "sorgu": "hesabım ele geçirilmesin diye ne yapmalıyım", "beklenen": "parola_guvenligi.docx"},
+    {"id": "S08", "sorgu": "sahte mail ile şifre çalma dolandırıcılığı", "beklenen": "parola_guvenligi.docx"},
+    {"id": "S09", "sorgu": "esen havadan elektrik nasıl üretilir", "beklenen": "yenilenebilir_enerji.pdf"},
+    {"id": "S10", "sorgu": "evlerin çatısına konan sistemler", "beklenen": "yenilenebilir_enerji.pdf"},
+    {"id": "S11", "sorgu": "bitkiler havaya oksijeni nasıl verir", "beklenen": "fotosentez.txt"},
+    {"id": "S12", "sorgu": "yaprakların besin üretimini hangi koşullar hızlandırır", "beklenen": "fotosentez.txt"},
+    {"id": "S13", "sorgu": "yer sarsıntısının büyüklüğü nasıl ölçülür", "beklenen": "deprem.txt"},
+    {"id": "S14", "sorgu": "denizde oluşan dev dalgalar kıyıyı nasıl vurur", "beklenen": "deprem.txt"},
+    {"id": "S15", "sorgu": "ışığın bile kaçamadığı uzay cisimleri", "beklenen": "kara_delik.txt"},
+    {"id": "S16", "sorgu": "altmış dört kareli tahtada oynanan oyunun taşları", "beklenen": "satranc.txt"},
+    {"id": "S17", "sorgu": "yarın İstanbul'da yağmur yağacak mı", "beklenen": null},
+    {"id": "S18", "sorgu": "en iyi akıllı telefon hangisi", "beklenen": null},
+    {"id": "S19", "sorgu": "futbolda ofsayt kuralı nedir", "beklenen": null},
+    {"id": "S20", "sorgu": "pizza hamuru nasıl açılır", "beklenen": null}
+  ]
+}

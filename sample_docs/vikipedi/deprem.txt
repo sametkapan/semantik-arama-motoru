@@ -1,0 +1,45 @@
+Deprem
+
+Deprem, yer sarsıntısı, seizma veya zelzele, yer kabuğunda beklenmedik bir anda ortaya çıkan enerji sonucunda meydana gelen sismik dalgalanmalar ve bu dalgaların yeryüzünü sarsması olayıdır. Sismik aktivite ile kastedilen, meydana geldiği alandaki depremin frekansı, türü ve büyüklüğüdür. Depremler sismograf ile ölçülür. Bu olayları inceleyen bilim dalına da sismoloji denir. Depremin büyüklüğü Moment magnitüd ölçeği (ya da eskiden kullanımda olan Richter ölçeği) ile belirlenir. Bu ölçeğe göre 3 ve altı büyüklükteki depremler genelde hissedilmezken 7 ve üstü büyüklükteki depremler yıkıcı olabilir. Sarsıntının şiddeti Mercalli şiddet ölçeği ile ölçülür. Depremin meydana geldiği noktanın derinliği de yıkım kuvveti üzerinde etkilidir, bu sebepten yeryüzüne yakın noktalarda gerçekleşen depremler daha çok hasara neden olmaktadır.
+Genel olarak deprem sözcüğü herhangi bir sismik olayın ürettiği (doğal bir fenomen olarak gerçekleşmiş veya insanların sebebiyet verdiği) sismik dalgaları adlandırmak için kullanılır. Depremler genellikle kırıkların (fay hatları) çatlamasıyla oluşur. Bunun yanı sıra volkanik faaliyetler, toprak kaymaları, mayın patlamaları veya nükleer patlamalar sonucunda da depremler gerçekleşebilir.
+
+Artçı depremler ve öncü depremler
+
+Artçı sarsıntı, bir önceki deprem olan ana şoktan sonra meydana gelen bir depremdir. Kayalar arasındaki hızlı gerilim değişimleri ve ilk depremden kaynaklanan gerilim ana şokun etkilerine uyum sağlayan yırtılmış fay düzlemi etrafındaki kabukla birlikte, bu artçı şokların ana nedenleridir.
+Bir artçı sarsıntı, ana şokla aynı bölgededir ancak her zaman daha küçük bir büyüklüktedir, ancak yine de daha önce ana şoktan hasar görmüş binalara daha da fazla hasar verecek kadar güçlü olabilirler.
+Bir artçı ana şoktan daha büyükse, artçı ana şok olarak yeniden adlandırılır ve ilk ana şok öncü deprem olarak yeniden adlandırılır.
+
+Yapay depremler
+
+Depremlerin büyük çoğunluğu dünyadaki tektonik tabakaların hareketi sonucu meydana gelir. Bunun yanı sıra insanlar da deprem oluşumuna neden olabilir. Büyük barajlar ve köprüler inşa ederken, toprağı delerken, kömür madeni kazarken veya petrol kuyuları açarken insanlar yapay depremlere sebebiyet verebilirler.
+
+Sismik dalgalar
+
+Her deprem, kayaların içinden farklı hızlarda geçen farklı türde sismik dalgalar üretir: boyuna P dalgaları (şok veya basınç dalgaları), enine S dalgaları ve yüzey dalgaları (Rayleigh dalgası ve Love dalgaları).
+Dünyanın iç kesimlerinde, şok veya P dalgaları S dalgalarından çok daha hızlı hareket eder (yaklaşık ilişki 1.7:1). Ortalama olarak depreme olan kilometre mesafesi, P ve S dalgası arasında geçen saniye sayısının 8 katı olarak kilometredir.
+S dalgaları ve daha sonra gelen yüzey dalgaları, P dalgalarına kıyasla hasarın çoğunu oluşturur. P dalgaları malzemeyi ilerledikleri yönde sıkıştırıp genişletirken, S dalgaları zemini yukarı, aşağı ve ileri geri sallar.
+
+Zemin sıvılaşması
+
+Zemin sıvılaşması sallantı sonrası suya doymuş tanecikli materyallerin sıkılığını kaybetmesi ve katı halden sıvı hale geçmesi şeklinde görülebilir. Bu durumda binalar ve köprüler çökebilir ya da bulunduğu noktaya batabilir. Örneğin; 1964 Alaska Depremi'nde pek çok yapı toprağın sıvılaşması sonucu çökmüştür.
+
+Tsunami
+
+Tsunamiler okyanus ya da denizlerin tabanında oluşan depreme bağlı taban çökmesi, zemin kaymaları gibi tektonik olaylar sebebiyle denizde açığa çıkan enerji sonucunda meydana gelen uzun periyotlu deniz dalgasını temsil eder.
+Derin denizde varlığı hissedilmezken sığ sulara geldiğinde dik yamaçlı kıyılarda ya da V tipi daralan körfez ve koylarda bazen 30 metreye kadar tırmanarak çok şiddetli akıntılar yaratabilen tsunamiler; insanlar için deprem, tayfun, çığ, yangın ya da sel gibi bir doğal afet haline gelebilmektedir.
+
+Başlıca depremler
+
+Yeryüzünde ölçülmüş en büyük deprem 22 Mayıs 1960 tarihinde Şili'nin Valdivia kentinde meydana gelen 9.5 büyüklüğündeki depremdir. Enerji boşalımı açısından kıyaslandığında ise bir sonraki en büyük deprem 9.2 ile 27 Mart 1964 tarihinde Alaska'da gerçekleşmiştir.
+
+Tahmin
+
+Deprem tahmini, sismoloji biliminin, belirtilen sınırlar dahilinde gelecekteki depremlerin zaman, konum ve büyüklüğünün belirtilmesiyle ilgilenen dalıdır. Depremlerin oluşacağı yer ve zamanı tahmin etmek için birçok yöntem geliştirilmiştir. Sismologların önemli araştırma çabalarına rağmen, belirli bir gün veya ay için bilimsel olarak tekrarlanabilir tahminler henüz yapılamamaktadır.
+
+Depreme hazırlık
+
+Deprem mühendisliğinin amacı, depremlerin binalar ve diğer yapılar üzerindeki etkilerini öngörmek ve bu yapıları hasar riskini en aza indirecek şekilde tasarlamaktır. Mevcut yapılar, depreme karşı dayanıklılıklarını artırmak için sismik güçlendirme ile değiştirilebilir. Deprem sigortası yaptırmak, bina sahiplerine depremlerden kaynaklanan kayıplara karşı finansal koruma sağlayabilir. İnsanlar deprem anında ve sonrasında neler yapılacağı konusunda eğitilebilir.
+
+Mitoloji ve deprem
+
+Yunan mitolojisinde, Poseidon depremlerin sebebi ve tanrısı olarak görülüyordu. Japon mitolojisinde, Namazu adı verilen dev kedi balığının depremlere sebep olduğuna inanılmıştır. Altayların kuzeyindeki Teleüt Türklerine göre, Dünya, dört gök öküzün üzerinde duruyordu ve öküzlerin kıpırdamalarından deprem oluyordu.

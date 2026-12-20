@@ -1,0 +1,37 @@
+Kara delik
+
+Kara delik, kütleçekiminin hiçbir madde veya elektromanyetik enerjinin kaçamayacağı kadar güçlü olduğu bir uzay-zaman bölgesidir. Albert Einstein’ın genel görelilik teorisi, yeterince yoğun bir kütlenin uzay-zamanı bükerek bir kara delik oluşturabileceğini öngörmektedir. Kaçışın olmadığı sınıra olay ufku denir. Kara delikler, ışık yansıtmadıkları için ideal bir kara cisim gibi davranırlar.
+Işığın kaçamayacağı kadar güçlü kütleçekim alanlarına sahip nesneler, ilk olarak 18. yüzyılda John Michell ve Pierre-Simon Laplace tarafından incelendi. 1916'da Karl Schwarzschild, bir kara deliği karakterize edecek ilk modern genel görelilik çözümünü buldu. Bilinen ilk kara delik, 1971 yılında birkaç araştırmacı tarafından bağımsız olarak tanımlanan Cygnus X-1 idi.
+Yıldız kütlesindeki kara delikler, büyük yıldızlar yaşam döngülerinin sonunda çöktüğünde meydana gelmektedir. Bir kara delik oluştuktan sonra çevresinden kütle emerek büyüyebilir. Süper kütleli kara deliklerin çoğu galaksinin merkezinde bulunduğu konusunda fikir birliği vardır.
+
+Sunuş ve terminoloji
+
+Kütlesi Güneş'in kütlesine eşit olan bir kara deliğin yarıçapı yalnızca yaklaşık 3 km'dir.
+Yıldızlar arası uzaklıklar söz konusu olduğunda, bir kara delik, herhangi bir göksel nesne üzerinde, kendisiyle aynı kütleye sahip bir göksel nesneninkinden daha fazla bir kütleçekim kuvveti uygulamaz. Örneğin Güneş'in yerinde onunla aynı kütleye sahip bir kara delik bulunsaydı, Güneş Sistemi’ndeki gezegenlerin yörüngelerinde küçük zaman ölçeğinde herhangi bir değişim olmayacaktı.
+Bir kara deliği doğrudan gözlemlemek imkânsızdır. Bilindiği gibi bir nesnenin görülebilmesi için, kendisinden ışık çıkması veya kendisine gelen ışığı yansıtması gerekir; oysa kara delikler çok yakınından geçen ışıkları bile yutmaktadırlar. Bununla birlikte varlığı, çevresi üzerindeki çekim etkisinden ve kara delik üzerine düşen yakınlardaki maddenin son derece ısınmış olmasından ve güçlü bir şekilde X ışını yaymasından anlaşılmaktadır.
+
+Özellikler
+
+Kara delikler çok az sayıdaki parametrelerle tanımlanmaları bakımından şaşkınlık verici nesnelerdir. Yaşadığımız evrendeki tanımları yalnızca üç parametreye bağlıdır: Kütle, elektriksel yük ve açısal momentum. Kara deliklerin tüm diğer parametreleri (boyu, biçimi vs.) bunlarla belirlenir. Bir kıyaslama yapmak gerekirse, örneğin bir gezegenin tanımlanmasında yüzlerce parametre söz konusudur.
+
+Olay ufku
+
+Işık ve maddenin artık kaçamadığı bölgeyi sınırlayan kuşağa “olay ufku” adı verilir. Bir yıldızın olay ufku, yıldızın çökmeden önceki kütlesiyle orantılıdır. Örneğin kütlesi 10 Güneş kütlesi olan bir yıldız içe çöküp kara delik haline geldiğinde çapı 60 km. olan bir olay ufkuna sahip olur. Bir kara delik madde yuttukça olay ufkunu genişletir, olay ufku genişledikçe de daha güçlü çekim alanına sahip olur.
+Olay ufkunun sınırına yaklaşmış bir gözlemci, kara delikten yeterince uzaktaki bir gözlemciye kıyasla, zamanın farklı bir şekilde aktığının farkına varacaktır. Uzaktaki gözlemci, diğerinde meydana gelen şeylerin gitgide daha yavaş seyrettiğini görecek, zamanın daha yavaş aktığı izleniminde olacaktır.
+Yıldızsal kara deliğe yaklaşan bir astronot daha olay ufkuna geçmeden gelgit etkileriyle parçalanacakken, dev kara deliğe yaklaşan bir astronot olay ufkuna bir güçlükle karşılaşmadan giriş yapacaktır.
+
+Yıldızsal kara delikler
+
+Ölmekte olan bir yıldız, eğer Güneş’imizin üç mislinden daha ağırsa, nötron yıldızı düzeyinde kalamaz, çekirdeğindeki tepkime ve yoğunluk artması devam eder ve kara delik haline gelir. Yıldızın kalbinde termonükleer tepkimelerle yanma tamamlandığı zaman, yakıt kalmadığı için, bir süpernova oluşur. Bu süpernova da ardında hızla içe çökecek bir öz kısım bırakabilir.
+
+Dev kara delikler
+
+Dev kara delikler birkaç milyon ile birkaç milyar güneş kütlesi arasında değişen bir kütleye sahiptir. Galaksilerin merkezinde bulunurlar. Galaksimiz Samanyolu da böyle bir kara delik içerir ve bu kara deliğe yakın yıldızların son derece hızlı hareket ettiklerinin gözlemlenmesi bu bulguyu doğrular.
+
+Kara deliklerin gözlemi
+
+Uluslararası bir radyo teleskop ağı olan Olay Ufku Teleskobu (Event Horizon Telescope – EHT) tarafından 2019 yılında ilk defa bir kara delik fotoğrafı çekildi. Bu fotoğraf M87 Galaksisi'nin merkezinde yer alan kara deliğin bir görüntüsü ve etrafında dolanan ısınmış gazın yaptığı ışıma görülebiliyor.
+
+Hawking ışınımı
+
+Kara delikler evrendeki en kararlı ve en uzun ömürlü cisimler olmalarına rağmen, sonsuza dek yaşayamazlar, Hawking ışınımı yaparak çok yavaşça enerjilerini kaybederler. 1974'te Stephen Hawking kuantum alan teorisini genel görelilikteki eğrilmiş uzayzamana uyguladı ve kara deliklerin aslında, günümüzde Hawking radyasyonu adıyla bilinen bir ışınım yaymakta olduğunu keşfetti. Kara delik nicelik olarak büyüdükçe, ısısı düşmektedir.

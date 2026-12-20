@@ -18,6 +18,8 @@
 - ✂️ **Akıllı parçalama:** Cümle sınırlarına saygılı, örtüşmeli (overlapping) chunking
 - 🧠 **Çok dilli embedding:** `intfloat/multilingual-e5-small` (384 boyut, Türkçe destekli, diller arası arama)
 - 🔎 **Anlamsal arama:** Kosinüs benzerliği + HNSW indeksi, belge bazında filtreleme
+- 🎯 **İlgililik filtresi:** Mutlak (`min_score`) + göreli (`relative_margin`) eşik; alakasız sonuçları gizler, cevabı olmayan sorularda "ilgili sonuç bulunamadı" der
+- 📊 **Değerlendirme:** 20 sorguluk etiketli set ile Hit@1, Hit@3, MRR, filtre başarımı ve p50/p95 yanıt süresi
 - 🗂️ **Belge yönetimi:** Listeleme, silme, aynı belgenin tekrar yüklenmesini engelleme (SHA-256)
 - 💾 **Kalıcı veri:** ChromaDB (vektörler) + SQLite (belge kayıtları), yeniden başlatınca veriler kaybolmaz
 - 🌐 **Web arayüzü + REST API:** Sürükle-bırak yükleme, Swagger dokümantasyonu (`/docs`)
@@ -90,6 +92,8 @@ python -m uvicorn app.main:app --reload
 | `CHUNK_SIZE` | `600` | Parça boyutu (karakter) |
 | `CHUNK_OVERLAP` | `100` | Parçalar arası örtüşme (karakter) |
 | `MAX_FILE_MB` | `10` | En büyük dosya boyutu |
+| `MIN_SCORE` | `0.82` | İlgililik filtresi: mutlak eşik (değerlendirme setiyle seçildi) |
+| `RELATIVE_MARGIN` | `0.05` | İlgililik filtresi: en iyi skora göre göreli eşik |
 
 ## API
 
@@ -105,8 +109,10 @@ python -m uvicorn app.main:app --reload
 ```bash
 curl -X POST http://127.0.0.1:8000/api/search \
   -H "Content-Type: application/json" \
-  -d '{"query": "araba neden pahalandı", "top_k": 3}'
+  -d '{"query": "araba neden pahalandı", "top_k": 3, "only_relevant": true}'
 ```
+
+`only_relevant: false` gönderilirse ilgililik filtresi uygulanmaz ve en yakın `top_k` sonuç olduğu gibi döner. Yanıttaki `filtered_out` alanı filtrenin kaç sonucu gizlediğini gösterir.
 
 ## Testler
 
@@ -116,6 +122,17 @@ pytest -m model      # gerçek modelle anlamsal arama testleri
 ```
 
 Hızlı testlerde gerçek model yerine deterministik bir `HashingEmbedder` kullanılır (Dependency Injection). Böylece testler saniyeler içinde ve internetsiz çalışır. `-m model` testleri ise kelime ortaklığı olmayan sorguların (ör. "araba" → "otomobil", İngilizce sorgu → Türkçe belge) doğru belgeyi bulduğunu gerçek modelle doğrular.
+
+## Değerlendirme
+
+```powershell
+python scripts/evaluate.py           # gerçek modelle (sonuç: eval/sonuclar.md)
+python scripts/evaluate.py --temel   # karşılaştırma: kelime sayımına dayalı temel yöntem
+```
+
+`eval/sorgular.json` içindeki 20 sorgu (16 cevaplı, 4 cevapsız) elle etiketlenmiştir. Betik; Hit@1, Hit@3, MRR, ilgililik filtresinin duyarlılık/reddetme/kesinlik oranlarını ve p50/p95 yanıt süresini hesaplar, ayrıca eşik değerlerini bir ızgara üzerinde tarayarak en iyi kombinasyonları listeler.
+
+Örnek belgelerin bir kısmı Türkçe Vikipedi'den alınmıştır (CC BY-SA 4.0); ayrıntılar `sample_docs/vikipedi/KAYNAKLAR.md` dosyasındadır.
 
 ## Proje yapısı
 
@@ -132,10 +149,13 @@ semantik-arama-motoru/
 │       ├── chunker.py           # Örtüşmeli parçalama algoritması
 │       ├── embedder.py          # Sentence-Transformers sarmalayıcısı
 │       ├── vector_store.py      # ChromaDB katmanı
+│       ├── relevance.py         # İlgililik filtresi (mutlak + göreli eşik)
 │       └── document_repository.py  # SQLite katmanı
 ├── static/                      # Web arayüzü
 ├── tests/                       # pytest testleri
-├── sample_docs/                 # Demo belgeleri
+├── sample_docs/                 # Demo belgeleri (vikipedi/ alt klasörü CC BY-SA)
+├── eval/sorgular.json           # 20 sorguluk değerlendirme seti
+├── scripts/evaluate.py          # Değerlendirme betiği
 └── .github/workflows/tests.yml  # CI
 ```
 
