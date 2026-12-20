@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Test / araç önbellekleri
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Uygulama verisi (vektör DB + SQLite) — her kullanıcı kendi verisini üretir
+data/
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Lisansı açık olmayan, yalnızca yerel demo için kullanılan belgeler
+sample_docs/yerel/

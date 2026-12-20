@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semantik Arama Motoru</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">◎</span>
+      <div>
+        <h1>Semantik Arama Motoru</h1>
+        <p>Kelimelere değil, anlama göre arama</p>
+      </div>
+    </div>
+    <div class="stats" id="stats">
+      <span><b id="stat-docs">–</b> belge</span>
+      <span><b id="stat-chunks">–</b> parça</span>
+      <span class="model" id="stat-model">model yükleniyor…</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="panel">
+      <h2>Belgeler</h2>
+      <label class="dropzone" id="dropzone">
+        <input type="file" id="file-input" accept=".txt,.md,.pdf,.docx" multiple hidden>
+        <span class="dz-icon">⇪</span>
+        <span class="dz-title">Dosya sürükleyin veya seçin</span>
+        <span class="dz-hint">TXT · MD · PDF · DOCX — en fazla 10 MB</span>
+      </label>
+      <div id="upload-status" class="upload-status"></div>
+      <ul id="doc-list" class="doc-list"></ul>
+      <p id="doc-empty" class="muted">Henüz belge yüklenmedi.</p>
+    </aside>
+
+    <section class="panel search-panel">
+      <form id="search-form" class="search-form">
+        <input id="query" type="text" placeholder="Ne arıyorsunuz? Örn: araba fiyatları neden arttı?" autocomplete="off" maxlength="500">
+        <button type="submit">Ara</button>
+      </form>
+      <div class="options">
+        <label>Sonuç sayısı
+          <select id="top-k">
+            <option>3</option><option selected>5</option><option>10</option><option>20</option>
+          </select>
+        </label>
+        <label>Kapsam
+          <select id="doc-filter"><option value="">Tüm belgeler</option></select>
+        </label>
+        <span id="took" class="muted"></span>
+      </div>
+      <div id="results" class="results">
+        <div class="placeholder">
+          <p>Bir soru ya da cümle yazın. Motor, kelimeler birebir geçmese bile <b>anlamca en yakın</b> paragrafları bulur.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
