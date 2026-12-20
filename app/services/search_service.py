@@ -29,6 +29,7 @@ from app.services.chunker import chunk_text
 from app.services.document_repository import DocumentRecord, DocumentRepository
 from app.services.embedder import Embedder
 from app.services.extractor import extract_sections, get_extension
+from app.services.relevance import filter_relevant
 from app.services.vector_store import ChunkHit, VectorStore
 
 
@@ -37,6 +38,8 @@ class SearchResponse:
     query: str
     took_ms: float
     results: list[ChunkHit]
+    only_relevant: bool = True
+    filtered_out: int = 0  # ilgililik filtresiyle gizlenen sonuç sayısı
 
 
 class SearchService:
@@ -104,7 +107,13 @@ class SearchService:
         return record
 
     # ------------------------------------------------------------------ arama
-    def search(self, query: str, top_k: int | None = None, document_id: str | None = None) -> SearchResponse:
+    def search(
+        self,
+        query: str,
+        top_k: int | None = None,
+        document_id: str | None = None,
+        only_relevant: bool = True,
+    ) -> SearchResponse:
         query = (query or "").strip()
         if not query:
             raise InvalidQueryError("Arama metni boş olamaz.")
@@ -120,8 +129,17 @@ class SearchService:
         start = time.perf_counter()
         query_vector = self.embedder.embed_query(query)
         hits = self.vector_store.query(query_vector, top_k, document_id)
+        results = hits
+        if only_relevant:
+            results = filter_relevant(hits, self.settings.min_score, self.settings.relative_margin)
         took_ms = round((time.perf_counter() - start) * 1000, 1)
-        return SearchResponse(query=query, took_ms=took_ms, results=hits)
+        return SearchResponse(
+            query=query,
+            took_ms=took_ms,
+            results=results,
+            only_relevant=only_relevant,
+            filtered_out=len(hits) - len(results),
+        )
 
     # ------------------------------------------------------------------ belge yönetimi
     def list_documents(self) -> list[DocumentRecord]:
@@ -144,6 +162,8 @@ class SearchService:
             "chunks": self.vector_store.count(),
             "model": self.embedder.model_name,
             "dimension": self.embedder.dimension,
+            "min_score": self.settings.min_score,
+            "relative_margin": self.settings.relative_margin,
         }
 
 

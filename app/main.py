@@ -95,10 +95,12 @@ def create_app(service: SearchService | None = None) -> FastAPI:
 
     @app.post("/api/search", response_model=SearchResponseOut, responses=ERROR_RESPONSES, tags=["Arama"])
     def search(body: SearchRequest, svc: SearchService = Depends(get_service)):
-        response = svc.search(body.query, body.top_k, body.document_id)
+        response = svc.search(body.query, body.top_k, body.document_id, body.only_relevant)
         return {
             "query": response.query,
             "took_ms": response.took_ms,
+            "only_relevant": response.only_relevant,
+            "filtered_out": response.filtered_out,
             "results": [hit.__dict__ for hit in response.results],
         }
 

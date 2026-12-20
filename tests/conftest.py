@@ -43,7 +43,13 @@ class HashingEmbedder:
 
 @pytest.fixture
 def settings(tmp_path) -> Settings:
-    return Settings(data_dir=tmp_path / "data", chunk_size=200, chunk_overlap=40, max_file_mb=1)
+    # Sahte embedder'ın skorları gerçek modelden çok farklıdır; bu yüzden genel testlerde
+    # ilgililik filtresi kapatılır (min_score=0, relative_margin=1). Filtrenin kendisi
+    # test_relevance.py'de kontrollü skorlarla ayrıca test edilir.
+    return Settings(
+        data_dir=tmp_path / "data", chunk_size=200, chunk_overlap=40, max_file_mb=1,
+        min_score=0.0, relative_margin=1.0,
+    )
 
 
 def make_service(settings: Settings) -> SearchService:

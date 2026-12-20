@@ -116,6 +116,7 @@ async function search(event) {
       query,
       top_k: Number($("top-k").value),
       document_id: $("doc-filter").value || null,
+      only_relevant: $("only-relevant").checked,
     };
     const data = await api("/api/search", {
       method: "POST",
@@ -132,9 +133,14 @@ async function search(event) {
 
 function renderResults(data) {
   const box = $("results");
-  $("took").textContent = `${data.results.length} sonuç · ${data.took_ms} ms`;
+  const hiddenText = data.filtered_out ? ` · ${data.filtered_out} düşük skorlu gizlendi` : "";
+  $("took").textContent = `${data.results.length} sonuç${hiddenText} · ${data.took_ms} ms`;
   if (!data.results.length) {
-    box.innerHTML = '<div class="placeholder"><p>Sonuç yok. Önce belge yükleyin.</p></div>';
+    box.innerHTML = data.filtered_out
+      ? `<div class="placeholder"><p><b>İlgili sonuç bulunamadı.</b><br>
+         Belgelerde bu soruyla yeterince benzer bir bölüm yok. ${data.filtered_out} düşük skorlu sonucu görmek için
+         "Yalnızca ilgili sonuçlar" seçeneğini kapatabilirsiniz.</p></div>`
+      : '<div class="placeholder"><p>Sonuç yok. Önce belge yükleyin.</p></div>';
     return;
   }
   box.innerHTML = data.results
@@ -153,7 +159,10 @@ function renderResults(data) {
         <p>${escapeHtml(r.text)}</p>
       </article>`;
     })
-    .join("");
+    .join("") +
+    (data.filtered_out
+      ? `<p class="hidden-note">${data.filtered_out} düşük skorlu sonuç ilgililik eşiği nedeniyle gizlendi.</p>`
+      : "");
 }
 
 // ------------------------------------------------------------- olaylar
@@ -170,5 +179,8 @@ $("file-input").addEventListener("change", (e) => {
   e.target.value = "";
 });
 $("search-form").addEventListener("submit", search);
+$("only-relevant").addEventListener("change", () => {
+  if ($("query").value.trim()) $("search-form").requestSubmit();
+});
 
 loadDocuments().catch(() => toast("Sunucuya bağlanılamadı", "error"));

@@ -21,6 +21,7 @@ class SearchRequest(BaseModel):
     query: str = Field(..., description="Doğal dilde arama metni", examples=["araba fiyatları neden arttı?"])
     top_k: int = Field(5, ge=1, le=20, description="Döndürülecek en fazla sonuç sayısı")
     document_id: str | None = Field(None, description="Yalnızca bu belgede ara (isteğe bağlı)")
+    only_relevant: bool = Field(True, description="İlgililik filtresi (mutlak + göreli eşik) uygulansın mı?")
 
 
 class SearchHit(BaseModel):
@@ -35,6 +36,8 @@ class SearchHit(BaseModel):
 class SearchResponseOut(BaseModel):
     query: str
     took_ms: float
+    only_relevant: bool
+    filtered_out: int = Field(..., description="Eşik altında kaldığı için gizlenen sonuç sayısı")
     results: list[SearchHit]
 
 
@@ -44,6 +47,8 @@ class StatsOut(BaseModel):
     chunks: int
     model: str
     dimension: int
+    min_score: float
+    relative_margin: float
 
 
 class ErrorOut(BaseModel):

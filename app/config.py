@@ -30,6 +30,12 @@ class Settings:
     max_top_k: int = 20
     # Sorgu metni için üst sınır (karakter)
     max_query_chars: int = 500
+    # İlgililik filtresi (bkz. app/services/relevance.py)
+    # Değerler scripts/evaluate.py ile 20 sorguluk etiketli sette 150 kombinasyon
+    # denenerek seçildi: min_score=0.82 tüm en iyi sonuçlarda ortak; relative_margin
+    # 0.03–0.10 aralığında sonuç değişmiyor, bu yüzden aralığın ortası (0.05) seçildi.
+    min_score: float = 0.82        # A) mutlak eşik
+    relative_margin: float = 0.05  # B) en iyi skora göre göreli eşik
 
 
 def load_settings() -> Settings:
@@ -42,4 +48,6 @@ def load_settings() -> Settings:
         chunk_size=int(os.getenv("CHUNK_SIZE", defaults.chunk_size)),
         chunk_overlap=int(os.getenv("CHUNK_OVERLAP", defaults.chunk_overlap)),
         max_file_mb=int(os.getenv("MAX_FILE_MB", defaults.max_file_mb)),
+        min_score=float(os.getenv("MIN_SCORE", defaults.min_score)),
+        relative_margin=float(os.getenv("RELATIVE_MARGIN", defaults.relative_margin)),
     )

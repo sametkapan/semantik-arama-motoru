@@ -87,6 +87,9 @@ body {
 .options { display: flex; gap: 18px; align-items: center; margin: 14px 0 18px; font-size: 13px; color: var(--muted); }
 .options select { margin-left: 6px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; }
 #took { margin-left: auto; }
+.toggle { display: flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; }
+.toggle input { accent-color: var(--accent); width: 16px; height: 16px; margin: 0; }
+.hidden-note { font-size: 13px; color: var(--muted); text-align: center; margin: 4px 0 0; }
 
 .placeholder { text-align: center; color: var(--muted); padding: 50px 20px; }
 
